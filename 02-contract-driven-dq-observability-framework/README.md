@@ -9,7 +9,7 @@ Most pipeline failures are **silent**: an upstream service stops emitting `payme
 
 ---
 
-## How This Solves It (10-15 YOE Design Choices)
+## How This Solves It
 - **JSON Data Contract (`contracts/orders_contract.json`):** Explicit agreement between Producer and Data Engineering defining required columns, allowed enum values, non-null thresholds, numeric bounds, and freshness SLAs.
 - **Statistical Volume & Distribution Drift (Z-Score):** Compares today's batch row count and mean order value against a rolling historical baseline (`mean`, `stddev`). A `|z| > 3.0` drop triggers a `HARD_FAIL` circuit breaker even if the schema is 100% valid.
 - **Severity-Tiered Circuit Breaker (`HARD_FAIL` vs. `WARN`):**
