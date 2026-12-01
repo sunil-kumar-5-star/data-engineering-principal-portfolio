@@ -1,0 +1,18 @@
+{
+  "dataset": "orders_daily_feed",
+  "owner": "checkout-platform-team",
+  "freshness_sla_hours": 24,
+  "required_columns": ["order_id", "customer_id", "order_ts", "amount_usd", "status"],
+  "not_null_columns": ["order_id", "customer_id", "amount_usd"],
+  "allowed_values": {
+    "status": ["PENDING", "SETTLED", "REFUNDED", "CANCELLED"]
+  },
+  "numeric_bounds": {
+    "amount_usd": {"min": 0.01, "max": 250000.0}
+  },
+  "volume_baseline": {
+    "mean_rows": 1000,
+    "stddev_rows": 80,
+    "max_z_score": 3.0
+  }
+}

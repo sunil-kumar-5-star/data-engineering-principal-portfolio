@@ -1,0 +1,7 @@
+{"event_id": "evt-001", "op": "c", "op_ts": "2026-11-30T10:00:00Z", "pk": "CUST-100", "after": {"customer_name": "Acme Corp", "email": "ap@acme.com", "country": "US", "credit_limit": 50000}}
+{"event_id": "evt-002", "op": "u", "op_ts": "2026-11-30T10:05:00Z", "pk": "CUST-100", "after": {"customer_name": "Acme Corp", "email": "billing@acme.com", "country": "US", "credit_limit": 75000}}
+{"event_id": "evt-002", "op": "u", "op_ts": "2026-11-30T10:05:00Z", "pk": "CUST-100", "after": {"customer_name": "Acme Corp", "email": "billing@acme.com", "country": "US", "credit_limit": 75000}}
+{"event_id": "evt-003", "op": "u", "op_ts": "2026-11-30T10:02:00Z", "pk": "CUST-100", "after": {"customer_name": "Acme Corp", "email": "stale@acme.com", "country": "US", "credit_limit": 40000}}
+{"event_id": "evt-004", "op": "c", "op_ts": "2026-11-30T10:10:00Z", "pk": "CUST-200", "after": {"customer_name": "Nordic Freight", "email": "ops@nordic.eu", "country": "SE", "credit_limit": 120000, "loyalty_tier": "PLATINUM"}}
+{"event_id": "evt-bad-json", broken_payload
+{"event_id": "evt-bad-type", "op": "c", "op_ts": "2026-11-30T10:15:00Z", "pk": "CUST-300", "after": {"customer_name": "Broken Co", "credit_limit": "NOT_A_NUMBER"}}

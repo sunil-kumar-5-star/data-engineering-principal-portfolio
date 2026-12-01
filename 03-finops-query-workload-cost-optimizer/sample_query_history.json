@@ -1,0 +1,7 @@
+[
+  {"query_id": "Q-101", "team": "marketing-bi", "credits_used": 14.5, "bytes_scanned_gb": 180.0, "query_text": "SELECT * FROM prod.fact_clickstream ORDER BY event_ts"},
+  {"query_id": "Q-102", "team": "marketing-bi", "credits_used": 14.2, "bytes_scanned_gb": 180.0, "query_text": "SELECT * FROM prod.fact_clickstream ORDER BY event_ts"},
+  {"query_id": "Q-103", "team": "marketing-bi", "credits_used": 14.8, "bytes_scanned_gb": 180.0, "query_text": "SELECT * FROM prod.fact_clickstream ORDER BY event_ts"},
+  {"query_id": "Q-104", "team": "finance-fpa", "credits_used": 2.1, "bytes_scanned_gb": 12.0, "query_text": "SELECT account_id, SUM(amount) FROM prod.gl_actuals WHERE fiscal_year = 2026 GROUP BY 1"},
+  {"query_id": "Q-105", "team": "ml-feature-eng", "credits_used": 22.0, "bytes_scanned_gb": 340.0, "query_text": "SELECT a.user_id, b.sku FROM dim_users a CROSS JOIN dim_products b"}
+]
