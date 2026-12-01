@@ -12,7 +12,7 @@ Anyone who has run production CDC pipelines (Postgres/MySQL -> Kafka/Debezium ->
 
 ---
 
-## How This Solves It (10-15 YOE Design Choices)
+## How This Solves It
 - **Deterministic Idempotency (`event_id` + `op_ts` watermark):** Every event is deduplicated against a persistent watermark/state store. Re-running the exact same micro-batch twice yields zero duplicate rows.
 - **Dead-Letter Queue (DLQ) Isolation:** A single malformed JSON record or missing primary key never fails the whole batch. It is quarantined into `dlq_events.jsonl` with the exact failure reason for replay after fix.
 - **Explicit Schema Drift Policy:**
