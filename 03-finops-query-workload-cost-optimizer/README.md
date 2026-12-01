@@ -12,7 +12,7 @@ Cloud warehouse bills routinely double or triple within 6 months of adoption—n
 
 ---
 
-## How This Solves It (10-15 YOE Design Choices)
+## How This Solves It
 - **SQL Anti-Pattern Static Analyzer:** Scans `query_text` for `SELECT *`, missing partition predicates (`WHERE date_key` / `WHERE created_at`) on large fact tables, `CROSS JOIN`, and `ORDER BY` without `LIMIT` on ad-hoc exploration.
 - **Cost Attribution (`credits * $/credit`):** Rolls up compute cost by `team`, `warehouse_size`, and `query_hash` so FinOps and Engineering leads see the top 10% of queries driving 80% of spend.
 - **Duplicate Query / Materialization Detector:** Flags `query_hash` patterns executed >10 times/day with high `bytes_scanned` as prime candidates for incremental materialization or Power BI aggregation tables.
